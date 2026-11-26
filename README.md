@@ -191,7 +191,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [The Single Most Important Internal Email in the History of Amazon](https://web.archive.org/web/20221127150918/https://pulseasync.com/operators/frameworks-for-remote-working/)
  * [Build Your Own X](https://github.com/danistefanovic/build-your-own-x) *(GitHub)*
  * [Accentuate the negative: making the non-perfect decision. Technical decision making](https://leaddev.com/technical-decision-making/accentuate-negative-making-non-perfect-decision)
-
+ * [Anatomy of a Payment](https://digbijoylabs.github.io/anatomy-of-a-payment/) - Open-source Apache-2.0 payment-rail workbench and [CC-BY-4.0 architectural paper](https://doi.org/10.5281/zenodo.24444210) for fintech and platform engineering leaders.
 
 ## Technologies
 
