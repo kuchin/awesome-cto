@@ -208,6 +208,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * Security
    * [Awesome Security](https://github.com/sbilly/awesome-security) *(GitHub)*
    * [SaaS CTO Security Checklist](https://web.archive.org/web/20230324072622/https://www.goldfiglabs.com/guide/saas-cto-security-checklist/)
+   * [Destiny Verify](https://github.com/karany97/destiny) *(GitHub)* - Zero-dependency 42-tool MIT local CLI and MCP auditing suite (GHA CI, SBOM/OSCAL/VEX, egress firewall, SaaS TCO consolidation)
  * Search
    * [Open Guide to Search Engineering](https://github.com/open-guides/og-search-engineering) *(GitHub)*
  * Cloud
