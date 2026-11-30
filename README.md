@@ -277,6 +277,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
    * [Option grants at seed](https://www.indexventures.com/rewardingtalent/option-grants-at-seed)
    * [Joining the new startup, with a handsome stock option allocation](https://twitter.com/gergelyorosz/status/1601134509424267264) - Gergely Orosz
    * [Equity 101 for Software Engineers at Big Tech and Startups](https://blog.pragmaticengineer.com/equity-for-software-engineers/) - Gergely Orosz
+   * [iso-amt-crossover-83b-qsbs-cli](https://github.com/hanzili/iso-amt-crossover-83b-qsbs-cli) - Zero-dependency offline Node.js CLI for startup equity ISO AMT crossover (Form 6251/8801), IRC §83(b) 30-day deadlines, RSU/NSO tax gaps, and §1202 QSBS modeling
  * Big companies
    * [Financial Planning & Analysis @ GitLab](https://about.gitlab.com/handbook/finance/financial-planning-and-analysis/)
    * [Framework for balancing and budgeting engineering resourcing](https://medium.com/engineering-operations/a-framework-for-balancing-and-budgeting-engineering-resourcing-d0cce0e6911c)
