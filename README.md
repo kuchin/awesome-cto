@@ -67,6 +67,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Lessons from Keith Rabois: How to Become a Magnet for Talent](https://delian.io/lessons-5)
  * [GitLab Talent Acquisition Framework](https://about.gitlab.com/handbook/hiring/talent-acquisition-framework/)
  * [Visualizing Tech Company Layoffs in 2022](https://www.visualcapitalist.com/visualizing-tech-company-layoffs-in-2022/)
+ * [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - Open-source runnable 60-minute technical assessments and scoring rubrics for GTM, RevOps, AI Ops, and Senior Full-Stack/DevOps roles
 
 
 ## People Management
