@@ -193,6 +193,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Accentuate the negative: making the non-perfect decision. Technical decision making](https://leaddev.com/technical-decision-making/accentuate-negative-making-non-perfect-decision)
 
 
+- [AgentStack](https://agents.techuis.nl) - Curated registry for AI agent stacks and Model Context Protocol implementations.
 ## Technologies
 
  * General
