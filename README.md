@@ -67,6 +67,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Lessons from Keith Rabois: How to Become a Magnet for Talent](https://delian.io/lessons-5)
  * [GitLab Talent Acquisition Framework](https://about.gitlab.com/handbook/hiring/talent-acquisition-framework/)
  * [Visualizing Tech Company Layoffs in 2022](https://www.visualcapitalist.com/visualizing-tech-company-layoffs-in-2022/)
+ * [Global Relocation & Salary Parity Dataset (2026)](https://github.com/Tivrin/global-relocation-and-salary-parity-2026) - Open CC-BY-4.0 dataset & CLI comparing purchasing-power-adjusted tech, AI, and finance salaries, housing, and effective taxes across 36 global hubs.
 
 
 ## People Management
