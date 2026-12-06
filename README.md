@@ -199,6 +199,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
    * [Developer Roadmaps](https://github.com/kamranahmedse/developer-roadmap) *(GitHub)*
    * [Coding Interview University](https://github.com/jwasham/coding-interview-university) *(GitHub)*
    * [Big-O explained in plain English](https://stackoverflow.com/a/487278/472433)
+    * [AI and Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) *(GitHub)*
  * Javascript
    * [JS: The Right Way](http://jstherightway.org)
    * [Frontend developer handbook 2019](https://frontendmasters.com/guides/front-end-handbook/2019/)
