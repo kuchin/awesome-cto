@@ -348,7 +348,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Awesome CTO Resources](https://github.com/mateusz-brainhub/awesome-cto-resources) *(GitHub)*
  * [Free Tools for Developers](https://free-for.dev)
  * [NfX - The Founder Library](https://www.nfx.com)
- * [foundr - Advices from founders](https://foundr.com/articles)
+ * [foundr - Advice from founders](https://foundr.com/articles)
  * [The Leadership Library for Engineers](https://leadership-library.dev)
  * [Rands Leadership Slack](https://randsinrepose.com/welcome-to-rands-leadership-slack/)
  * [Engineering Managers Slack](https://engmanagers.github.io)
