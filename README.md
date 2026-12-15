@@ -359,6 +359,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
 ## Other
 - [Awesome CEO](https://github.com/kuchin/awesome-ceo) *(GitHub)*
 - [Awesome TPM](https://github.com/kuchin/awesome-tpm) *(GitHub)*
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 
 ## License
