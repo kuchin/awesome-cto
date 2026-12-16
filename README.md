@@ -144,7 +144,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Basecamp Employee Handbook](https://github.com/basecamp/handbook)
  * [GitLab Team Handbook](https://about.gitlab.com/handbook/)
  * [How HashiCorp Works](https://works.hashicorp.com/)
- * [Small-Team Engineering Handbook](https://github.com/Abhinav1299dev/small-team-engineering-handbook) - engineering rules and templates for teams of 3–10 without QA, DevOps or PM
+ * [Small-Team Engineering Handbook](https://github.com/Abhinav1299dev/Engineering-handbook) - engineering rules and templates for teams of 3–10 without QA, DevOps or PM
 
 
 ## Development process
