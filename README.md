@@ -143,7 +143,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Valve Employee Handbook](https://www.valvesoftware.com/company/Valve_Handbook_LowRes.pdf)
  * [Basecamp Employee Handbook](https://github.com/basecamp/handbook)
  * [GitLab Team Handbook](https://about.gitlab.com/handbook/)
- * [How HashiCorp Works](https://works.hashicorp.com/)
+ * [How HashiCorp Works](https://works.hashicorp.com/)  * [Agentic Engineering Playbook](https://github.com/gannu1991/agentic-engineering-playbook) - Open-source (MIT) checkpoints, hiring rubrics, and CI review gates for shipping production software with AI coding agents.
 
 
 ## Development process
