@@ -257,6 +257,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Lean Canvas](https://leanstack.com/leancanvas) + [Miro template](https://miro.com/templates/lean-canvas/)
  * [Open Source Pitch Deck Templates for Figma](https://www.figmafinder.com/figma-pitch-deck)
  * [List of startups that had successful pivots](https://github.com/fikrikarim/companies-with-successful-pivot) *(GitHub)*
+ * [2026 Cross-Border Legal & Statutory Benchmark](https://orbidlegal.com/benchmark) - Free, no-login reference on EOR caps, entity capital rules, breach clocks, and arbitration fees across 8 markets (JSON API, not legal advice).
  
 
 ## Due Diligence
