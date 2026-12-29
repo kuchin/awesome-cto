@@ -340,7 +340,6 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
 
  * [Chain of Thought](https://www.chainofthought.show/) - AI infrastructure and engineering leadership interviews
  * [CTO Insights Podcast](https://ctoinsights.adevait.com/) - Stories and advice from CTOs
- * [The Engineering Leadership Podcast](https://engineeringleadership.xyz/) - How engineering leaders build and scale teams
  * [Lenny's Podcast](https://www.lennyspodcast.com/) - Product, growth, and engineering management
  * [Level Up Engineering](https://codingsans.com/engineering-management-podcast) - Engineering management practices from industry leaders
  * [The Pragmatic Engineer Podcast](https://blog.pragmaticengineer.com/podcast/) - Inside tech hiring, engineering culture, and career growth
