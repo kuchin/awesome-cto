@@ -135,6 +135,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [What TPMs Do and What Software Engineers Can Learn From Them](https://newsletter.pragmaticengineer.com/p/what-tpms-do) - Gergely Orosz
  * [How to Scope a New Feature](https://www.prodify.group/blog/how-to-scope-a-new-feature)
  * [Measuring an engineering organization](https://lethain.com/measuring-engineering-organizations/) - Will Larson
+* [Feedvote](https://feedvote.app) - Public feedback boards, roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 
 ## Handbooks
