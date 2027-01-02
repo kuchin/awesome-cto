@@ -323,6 +323,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
 ## Marketing
 
  * [Developer Marketing Guide](https://www.devmarketingguide.com)
+ * [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory comparing 90+ white-label B2B SaaS platforms with custom-domain/SMTP leak audits and wholesale margins
  * [Top Resources for Startup Marketing and PR](https://docs.google.com/spreadsheets/d/1tAiya71mDQgtwn_F9-mNQhuc7GdsQ5e2_BeG69Cb82A/edit#gid=0)
  * [SaaS Email Marketing Handbook](https://saasemailmarketing.net)
  * [How today's fastest growing B2B businesses found their first ten customers](https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses)
